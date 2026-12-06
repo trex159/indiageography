@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISC Geography XII: 4 Hour Study Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <strong>ISC Geography XII</strong>
+    <nav>
+      <a href="#plan">Plan</a><a href="#summaries">Summaries</a><a href="#cards">Cards</a><a href="#quiz">Quiz</a><a href="#links">Links</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Four hours. Seven blocks. Done.</h1>
+    <p>Everything in the Class XII theory paper (India in the World's Context), without map and project work. Tick off each block as you finish it.</p>
+    <div class="progress"><div id="bar"></div></div>
+    <p id="progText" class="small"></p>
+  </section>
+
+  <section id="plan"><h2>Study plan</h2><ol id="planList" class="plan"></ol>
+    <p class="small">Exam format: Section A 14 marks, Section B 28 marks (4 each), Section C 28 marks (7 each). Many questions ask you to analyse or evaluate, so always give causes, effects and one example.</p></section>
+
+  <section id="summaries"><h2>Summaries</h2><div id="sumList"></div></section>
+
+  <section id="cards"><h2>Study cards</h2>
+    <div id="card" class="card" tabindex="0" role="button" aria-label="Flip card"><span id="cardText"></span></div>
+    <div class="row">
+      <button id="prev">Previous</button><span id="cardCount" class="small"></span><button id="next">Next</button>
+      <button id="shuffle" class="ghost">Shuffle</button>
+    </div>
+    <p class="small">Click the card or press Space to flip. Arrow keys move between cards.</p>
+  </section>
+
+  <section id="quiz"><h2>Quiz</h2>
+    <p class="small">Section A style single choice and assertion-reason questions. Each set draws 30 at random.</p>
+    <div class="controls"><button id="newSet">New 30-question set</button>
+      <label for="questionFilter">Questions:
+        <select id="questionFilter">
+          <option value="all">All</option>
+          <option value="unanswered">Only unanswered</option>
+          <option value="incorrect">Only incorrect</option>
+          <option value="incorrect-or-unanswered">Incorrect or unanswered</option>
+          <option value="correct">Repeat correct</option>
+          <option value="answered">All answered</option>
+        </select>
+      </label>
+      <button id="resetDone" class="ghost">Reset progress</button></div>
+    <p id="qStatus" class="small"></p>
+    <div id="quizBox"></div></section>
+
+  <section id="links"><h2>Videos and resources</h2>
+    <p class="small">Search links open results for the exact topic, so they never go out of date.</p>
+    <ul id="linkList" class="links"></ul></section>
+</main>
+<footer class="wrap small">Based on the ISC 2027 syllabus, specimen paper and CISCE practice questions.</footer>
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
